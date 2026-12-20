@@ -13,7 +13,7 @@ Android uygulaması ile [HashVault.pro](https://hashvault.pro) Monero mining poo
 
 ## Kurulum
 
-APK'yı [Releases](https://github.com/egeuysalli/hashvault-app/releases) sayfasından indirin.
+APK'yı [Releases](https://github.com/ege-kilavuz/hashvault-app/releases) sayfasından indirin.
 
 ## Build
 
